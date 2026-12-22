@@ -30,3 +30,12 @@ npm-debug.log*
 
 # 8. 별도 저장소로 관리하는 프로젝트
 my-portfolio/
+
+# lecture1 내 별도 저장소 프로젝트
+lecture1/my-community/
+
+# mini_sns 별도 저장소 프로젝트
+mini_sns/
+
+# lecture1 포트폴리오 별도 저장소 프로젝트
+lecture1/portfolio/
